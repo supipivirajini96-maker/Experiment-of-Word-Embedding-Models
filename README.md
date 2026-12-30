@@ -1,5 +1,3 @@
-# st126489-NLP-Assignment1
-
 # Word Embeddings from Scratch and with Gensim
 
 This repository contains implementations and experiments related to **word embedding models**, including **Word2Vec** and **GloVe**, built both **from scratch** and using **Gensim**.
